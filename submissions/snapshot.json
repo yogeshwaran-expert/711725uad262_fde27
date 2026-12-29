@@ -1,0 +1,2948 @@
+{
+  "app_version": "0.8.1",
+  "content_id": "forward-deployed-engineer",
+  "content_version": "1.0.2",
+  "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
+  "generated_at": "2026-12-29T07:13:22Z",
+  "installation_id": "ccf834f8-791a-40ee-b358-35648d3ceba2",
+  "integrity_flags": [],
+  "log_head_hash": "c5d3d376c656a0b478fd04875bf607d0f92ec938369dc5d9cd3125404339a364",
+  "log_head_seq": 2,
+  "previous_commit": null,
+  "previous_snapshot_hash": null,
+  "sealed_count": 0,
+  "sealed_head_sha256": null,
+  "snapshot_id": "880a5c5f-ef03-448a-b550-46021b4a0131",
+  "snapshot_schema_version": "1.0",
+  "summary": {
+    "achievements": [
+      {
+        "earned_at": "2026-12-29T07:13:19Z",
+        "id": "first_steps"
+      }
+    ],
+    "modules": [
+      {
+        "activities": [
+          {
+            "activity_id": "d1-daily-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-fill-variables",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-fix-join",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-fix-quotes",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-order-of-lines",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-print-heading",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-fde",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-fix-fine",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-join",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-order",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-order-cost",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-seats",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-q-sentence",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-room-cost",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-setup-check",
+            "attempts": 1,
+            "best_score": {
+              "max": 5,
+              "score": 5
+            },
+            "passed": true
+          },
+          {
+            "activity_id": "d1-step-heading",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d1-two-hostels",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 1,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d01-first-program"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d2-branches",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-clean-answer",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-fill-discount",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-fix-limit",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-fix-or",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-gate-program",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-coupon",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-equal",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-fill-canteen",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-fix-plates",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-lunch",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-meal",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-q-order-check",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-repair-cost",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-room-check",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-step-priority",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d2-which-first",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d02-decisions"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d3-count-urgent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-days-to-finish",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-fill-total",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-fix-endless",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-fix-reset",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-print-rooms",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-fill-while",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-fix-tickets",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-full-bus",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-order-average",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-passengers",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-range",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-q-stars",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-range-end",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-step-shift",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-water-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d3-why-loop",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d03-loops"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d4-bill-function",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-call-order",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-fill-function",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-first-function",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-fix-early-return",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-fix-none",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-priority-function",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-delivery",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-fill-def",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-fix-scope",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-fruit",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-order-function",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-parameter",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-q-stock",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-shift-summary",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-step-functions",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d4-why-function",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d04-functions"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d5-choose-shape",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-count-by-status",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-filter-hostel",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-first-commit",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-fix-keyerror",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-fix-shared-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-list-steps",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-longest-wait",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-average",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-dictionary",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-fill-filter",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-fix-last",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-index",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-order-git",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-q-update",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-step-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d5-terminal-walk",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d05-lists-and-git"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d6-count-lines",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-fill-csv",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-fix-hidden-error",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-fix-traceback",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-import-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-loads-type",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-errors",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-fix-write",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-menu-total",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-order-debug",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-settings",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-try",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-q-with",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-run-a-script",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-safe-hours",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-step-storage",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d6-why-file",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d06-files-and-errors"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d7-clean-hostel",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-count-dictionary",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-first-question",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-fix-average",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-fix-doubles",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-full-clean",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-owner-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-parse-since",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-explain",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-fill-count",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-fix-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-order-clean",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-phone",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-sorted",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-q-unknown",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-question-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d7-step-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d07-client-day-one"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d8-class-or-object",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-fill-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-first-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-fix-self",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-fix-shared-values",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-guard-rule",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-objects-from-rows",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-battery",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-bus",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-fill-module",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-fix-taxi",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-order-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-playlist",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-q-self",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-shelf-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-step-class",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-two-objects",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d8-virtual-environment",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 18,
+        "best_assessment": null,
+        "module_id": "d08-classes-and-modules"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d9-assert-line",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-branch-task",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-fix-with-tests",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-find-case",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-first-fail",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-fix-test",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-git-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-limit",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-order-old-code",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-q-tdd-parking",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-read-old-code",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-split-bill",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-step-tests",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-tdd-priority",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-tdd-unique",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-what-test-says",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d9-write-checks",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d09-tests-and-reading-code"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d10-fill-query",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-fix-null",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-fix-order",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-lab-morning-list",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-predict-where",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-fill-sql",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-fix-books",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-null",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-order-sql",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-predict-books",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-python-books",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-q-thin-books",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-search-title",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-select-two",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-step-queries",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-three-longest",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d10-why-database",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d10-sql-questions"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d11-affected-beds",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-fill-group",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-first-join",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-fix-double-sum",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-fix-missing-on",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-lab-cost-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-lab-no-visit",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-predict-left",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-fix-zero",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-functions",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-left",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-order-group",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-popular",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-predict-sum",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-q-town-sales",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-step-by-hostel",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d11-why-two-tables",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d11-sql-joins-groups"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d12-change-status",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-create-table",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-design-mess",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-fill-sqlite",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-fix-injection",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-fix-transaction",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-import-into-db",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-buy",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-commit",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-fill-rules",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-fix-update",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-low-stock",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-many",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-q-order-db",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-relations",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-step-db",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d12-where-phone",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d12-database-design"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d13-compare-days",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-fill-upsert",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-fix-lost-rows",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-fix-silent-column",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-half-file",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-add-up",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-clean-price",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-dates",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-fix-doubles",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-idempotent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-order-night",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-q-stage-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-read-date",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-run-the-import",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-step-pipeline",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-ticket-code",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d13-two-values",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d13-data-pipelines"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d14-dict-compare",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-different-rooms",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-explain-difference",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-find-the-reason",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-first-step",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-fix-false-difference",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-normal-key",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-only-hostel",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-possible-matches",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-actions",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-compare",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-key",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-library-message",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-missing-books",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-moved",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-q-order-reconcile",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d14-step-reconcile",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d14-client-day-two"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d15-browser-tools",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-explain-404",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-fill-request",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-fix-get-changes",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-fix-path-id",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-parse-url",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-build-query",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-codes",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-fix-code",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-method",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-order-request",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-query",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-q-route",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-read-log",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-status-family",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-step-handle",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d15-which-side",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d15-how-the-web-works"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d16-fill-form-code",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-filter-page",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-fix-template",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-fix-unsafe-page",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-hostel-route",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-predict-routes",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-feedback",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-fill-route",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-fix-order",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-flask-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-predict-flask",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-price-route",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-q-redirect",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-run-locally",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-step-website",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d16-why-check-again",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d16-flask-pages"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d17-choose-method",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-discuss-change",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-fix-crash-500",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-page-or-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-paginate",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-predict-json",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-fill-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-fix-shop-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-loans-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-order-field",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-predict-page",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-stats-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-q-status",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-step-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-validate-ticket",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d17-write-api-doc",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d17-json-api"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d18-fix-double-webhook",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-fix-hidden-key",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-no-timeout",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-plan-integration",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-predict-retry",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-api-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-fix-forever",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-order-hook",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-predict-seen",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-rate",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-safe-read",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-q-timeout-pay",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-should-retry",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-step-notify",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-weather-cache",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d18-webhook-route",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d18-using-apis"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d19-attack-cure",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-attack-yourself",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-explain-roles",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-fix-idor",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-fix-login-hint",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-hidden-button",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-predict-hash",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-fix-library",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-order-request-check",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-password-rules",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-predict-role",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-review",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-store",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-q-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-salted-hash",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-step-auth",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d19-too-many-tries",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d19-security"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d20-build-and-run",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-fill-dockerfile",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-fix-compare-env",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-fix-config",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-linux-questions",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-linux-tour",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-parse-mode",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-container-clinic",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-docker-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-fix-docker",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-lost-data",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-modes",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-order-docker",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-q-predict-env",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-step-config",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d20-why-container",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d20-linux-docker"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d21-automatic-checks",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-fix-release",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-friday-release",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-order-incident",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-alarm",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-fix-health",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-order-column",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-predict-level",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-release-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-shop-incident",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-q-spike",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-read-json-log",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-rollback-target",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-step-health",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-tdd-old-tickets",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d21-write-postmortem",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d21-deploy-and-repair"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d22-build-prompt",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-estimate-cost",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-fix-trust",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-improve-a-prompt",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-predict-likely",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-prompt-parts",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-ai-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-clinic-ai",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-fix-prompt",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-invented",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-order-ai",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-order-from-text",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-q-predict-parse",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-should-we-use-ai",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-step-ai",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d22-true-about-models",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d22-language-models"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d23-chunks",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-cosine",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-fix-permissions",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-fix-source-check",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-predict-overlap",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-fix-cut",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-not-found",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-order-rag",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-predict-sets",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-rag-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-synonyms",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-q-top",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-score",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-step-search",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-test-the-search",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-two-truths",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d23-why-rag",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 17,
+        "best_assessment": null,
+        "module_id": "d23-search-and-rag"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d24-attack-the-agent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-check-call",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-design-agent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-fix-endless-agent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-fix-injection-rights",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-log-costs",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-predict-loop",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-agent-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-best-tool",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-budget",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-fix-approve",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-order-agent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-predict-agent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-q-tool-bot",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-step-agent",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d24-who-acts",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d24-agents-and-tools"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d25-build-eval-set",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-by-group",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-fix-flaky",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-predict-accuracy",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-attack-check",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-cases",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-cheapest",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-eval-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-fix-rate",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-order-evals",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-q-predict-regression",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-recall-precision",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-report-quality",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-slow-users",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-step-evals",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d25-three-examples",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d25-testing-ai"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d26-app-wish",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-fix-estimate",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-interview",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-mixed-week",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-practise-demo",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-bad-handover",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-client-words",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-order-project",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-predict-range",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-scope-clinic",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-scope-wish",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-q-status",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-rank-problems",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-say-no",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-step-handover",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d26-write-scope",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d26-client-work"
+      },
+      {
+        "activities": [
+          {
+            "activity_id": "d27-build-kitchen",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-checked-summary",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-clean-orders",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-final-demo",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-find-differences",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-kitchen-api",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-kitchen-report",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-advice",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-first",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-fix",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-merge",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-route",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-sql",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-q-final-tools",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-read-the-client",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          },
+          {
+            "activity_id": "d27-step-final",
+            "attempts": 0,
+            "best_score": null,
+            "passed": false
+          }
+        ],
+        "activities_passed": 0,
+        "activities_total": 16,
+        "best_assessment": null,
+        "module_id": "d27-final-project"
+      }
+    ],
+    "xp_total": 5
+  },
+  "work_files": []
+}
